@@ -24,7 +24,7 @@ Omarchy aplica la paleta y las superficies del shell y genera los colores de ter
 | Barra | Fondo negro con alfa de 0.88 |
 | Paneles | Fondo negro con alfa de 0.80 y borde de 1 px |
 
-La paleta vive en [`colors.toml`](colors.toml). [`shell.toml`](shell.toml) configura barra, controles, paneles, lanzador, notificaciones y bloqueo. [`hyprland.lua`](hyprland.lua) y las configuraciones de Alacritty, Foot, Ghostty y Kitty son componentes para una copia local de confianza. Omarchy filtra esos archivos al instalar un tema por URL. La captura muestra una sesión real con el tema local. [Manual de temas personalizados de Omarchy](https://omarchy.org/manual/making-your-own-theme/)
+La paleta vive en [`colors.toml`](colors.toml). [`shell.toml`](shell.toml) configura barra, controles, paneles, lanzador, notificaciones y bloqueo. La captura muestra una sesión real con una personalización local de Rubí OLED. [Manual de temas personalizados de Omarchy](https://omarchy.org/manual/making-your-own-theme/)
 
 ## Fondos
 
